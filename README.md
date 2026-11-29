@@ -44,6 +44,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 
 
 
+
 <!-- BEGIN REPO SIZES -->
 | Repo | Size |
 | --- | --- |
@@ -57,7 +58,8 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 | [audioplayers](https://github.com/warrenwoodhouse/audioplayers) | 25 KB |
 | [badges](https://github.com/warrenwoodhouse/badges) | 612 KB |
 | [bastille-uprising-game](https://github.com/warrenwoodhouse/bastille-uprising-game) | 1 KB |
-| [bloggertemplates](https://github.com/warrenwoodhouse/bloggertemplates) | 4.25 MB |
+| [blog](https://github.com/warrenwoodhouse/blog) | 1 KB |
+| [bloggertemplates](https://github.com/warrenwoodhouse/bloggertemplates) | 4.26 MB |
 | [buttons](https://github.com/warrenwoodhouse/buttons) | 2.71 MB |
 | [calculator](https://github.com/warrenwoodhouse/calculator) | 12 KB |
 | [charactersheet](https://github.com/warrenwoodhouse/charactersheet) | 8 KB |
@@ -81,7 +83,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 | [feeds](https://github.com/warrenwoodhouse/feeds) | 48 KB |
 | [flags](https://github.com/warrenwoodhouse/flags) | 6.04 MB |
 | [fonts](https://github.com/warrenwoodhouse/fonts) | 182 KB |
-| [footer](https://github.com/warrenwoodhouse/footer) | 50 KB |
+| [footer](https://github.com/warrenwoodhouse/footer) | 58 KB |
 | [forums](https://github.com/warrenwoodhouse/forums) | 5 KB |
 | [gamemaps](https://github.com/warrenwoodhouse/gamemaps) | 5 KB |
 | [games](https://github.com/warrenwoodhouse/games) | 181 KB |
@@ -133,7 +135,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 | [simcity3000](https://github.com/warrenwoodhouse/simcity3000) | 5 KB |
 | [site](https://github.com/warrenwoodhouse/site) | 4 KB |
 | [slice](https://github.com/warrenwoodhouse/slice) | 98 KB |
-| [social](https://github.com/warrenwoodhouse/social) | 3 KB |
+| [social](https://github.com/warrenwoodhouse/social) | 4 KB |
 | [source-sdk-2013](https://github.com/warrenwoodhouse/source-sdk-2013) | 674.95 MB |
 | [spreadsheets](https://github.com/warrenwoodhouse/spreadsheets) | 142 KB |
 | [templates](https://github.com/warrenwoodhouse/templates) | 19 KB |
@@ -148,11 +150,11 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 | [wallpapers](https://github.com/warrenwoodhouse/wallpapers) | 4 KB |
 | [warren](https://github.com/warrenwoodhouse/warren) | 12 KB |
 | [warrencode](https://github.com/warrenwoodhouse/warrencode) | 1 KB |
-| [warrenwoodhouse](https://github.com/warrenwoodhouse/warrenwoodhouse) | 2.03 MB |
-| [warrenwoodhouse.github.io](https://github.com/warrenwoodhouse/warrenwoodhouse.github.io) | 563 KB |
+| [warrenwoodhouse](https://github.com/warrenwoodhouse/warrenwoodhouse) | 1.70 MB |
+| [warrenwoodhouse.github.io](https://github.com/warrenwoodhouse/warrenwoodhouse.github.io) | 350 KB |
 | [warrenx](https://github.com/warrenwoodhouse/warrenx) | 8 KB |
 | [widgets](https://github.com/warrenwoodhouse/widgets) | 56 KB |
-| [wiki](https://github.com/warrenwoodhouse/wiki) | 14 KB |
+| [wiki](https://github.com/warrenwoodhouse/wiki) | 16 KB |
 | [wordpressthemes](https://github.com/warrenwoodhouse/wordpressthemes) | 4 KB |
 | [zoomvirtualbackdrops](https://github.com/warrenwoodhouse/zoomvirtualbackdrops) | 4 KB |
 <!-- END REPO SIZES -->
