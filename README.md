@@ -160,12 +160,13 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 | [zoomvirtualbackdrops](https://github.com/warrenwoodhouse/zoomvirtualbackdrops) | 4 KB |
 <!-- END REPO SIZES -->
 
-<sub>Widget made using [GitHub Repo Sizes](https://warrenwoodhouse.github.io/widgets/github/reposizes) by [Warren Woodhouse](https://warrenwoodhouse.github.io/)</sub>
+<sub>Widget made using [GitHub Repo Size Plugin](https://warrenwoodhouse.github.io/reposize) by [Warren Woodhouse](https://warrenwoodhouse.github.io/)</sub>
 
 # Creations
 Things I’ve created over the years. You’ll also find external links here that link to pages where my contents are stored on other services, such as that of The Sims 4 Gallery, for instance.
 
 * [Warren Maps](https://warrenwoodhouse.github.io/maps): Custom made interactive and static maps, you’ll also find a Maps Wiki here, Map Editors for Leaflet and MediaWiki as well as Map Icons as well. My Google MyMaps maps have been converted into Leaflet maps and migrated to here.
+* [GitHub Repo Size Plugin](https://warrenwoodhouse.github.io/reposize): Free GitHub only plugin that allows you to showcase all of your repositories sizes in Megabytes on your own README file.
 * [Amazon Silk for Leaflet Plugin](https://warrenwoodhouse.github.io/amazonsilkforleaflet): A free to use plugin for Leaflet, tailored for various map layouts and includes keyboard support, accessibility support for disabled users and more.
 * [T-Codes (formerly: The-Music-Codes, Piczo Zone and Piczo Pros)](https://warrenwoodhouse.blogspot.com/codes): Tutorials, How Tos and created content to help build your websites and blogs from the ground up. This website features an extensive collection of codes by me and ones I’ve acquired 20 years ago. You’ll also find widgets, plugins, web designs and more. Check it out! Also includes my archive of WidgetBox widgets which have all been converted for modern uses.
 * [Warren Game Guides](https://warrenwoodhouse.blogspot.com/gameguides): Check out my entire library of Game Guides that I’ve written over the years.
