@@ -49,6 +49,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 
 
 
+
 <!-- BEGIN REPO SIZES -->
 | Repo | Size |
 | --- | --- |
@@ -68,7 +69,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 | [buttons](https://github.com/warrenwoodhouse/buttons) | 2.71 MB |
 | [calculator](https://github.com/warrenwoodhouse/calculator) | 12 KB |
 | [charactersheet](https://github.com/warrenwoodhouse/charactersheet) | 8 KB |
-| [checklist](https://github.com/warrenwoodhouse/checklist) | 17 KB |
+| [checklist](https://github.com/warrenwoodhouse/checklist) | 22 KB |
 | [cityhotspots](https://github.com/warrenwoodhouse/cityhotspots) | 7 KB |
 | [clocks](https://github.com/warrenwoodhouse/clocks) | 929 KB |
 | [codes](https://github.com/warrenwoodhouse/codes) | 138 KB |
@@ -88,7 +89,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 | [feedmaker](https://github.com/warrenwoodhouse/feedmaker) | 291 KB |
 | [feeds](https://github.com/warrenwoodhouse/feeds) | 48 KB |
 | [flags](https://github.com/warrenwoodhouse/flags) | 6.04 MB |
-| [fonts](https://github.com/warrenwoodhouse/fonts) | 182 KB |
+| [fonts](https://github.com/warrenwoodhouse/fonts) | 185 KB |
 | [footer](https://github.com/warrenwoodhouse/footer) | 58 KB |
 | [forums](https://github.com/warrenwoodhouse/forums) | 5 KB |
 | [gamemaps](https://github.com/warrenwoodhouse/gamemaps) | 5 KB |
