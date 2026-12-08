@@ -56,6 +56,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 
 
 
+
 <!-- BEGIN REPO SIZES -->
 | Repo | Size |
 | --- | --- |
@@ -76,6 +77,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 | [calculator](https://github.com/warrenwoodhouse/calculator) | 12 KB |
 | [charactersheet](https://github.com/warrenwoodhouse/charactersheet) | 8 KB |
 | [checklist](https://github.com/warrenwoodhouse/checklist) | 22 KB |
+| [ciphers](https://github.com/warrenwoodhouse/ciphers) | 13 KB |
 | [cityhotspots](https://github.com/warrenwoodhouse/cityhotspots) | 7 KB |
 | [clocks](https://github.com/warrenwoodhouse/clocks) | 929 KB |
 | [codes](https://github.com/warrenwoodhouse/codes) | 138 KB |
@@ -166,7 +168,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 | [wallpapers](https://github.com/warrenwoodhouse/wallpapers) | 4 KB |
 | [warren](https://github.com/warrenwoodhouse/warren) | 12 KB |
 | [warrencode](https://github.com/warrenwoodhouse/warrencode) | 1 KB |
-| [warrenwoodhouse](https://github.com/warrenwoodhouse/warrenwoodhouse) | 1.78 MB |
+| [warrenwoodhouse](https://github.com/warrenwoodhouse/warrenwoodhouse) | 1.79 MB |
 | [warrenwoodhouse.github.io](https://github.com/warrenwoodhouse/warrenwoodhouse.github.io) | 420 KB |
 | [warrenx](https://github.com/warrenwoodhouse/warrenx) | 8 KB |
 | [widgets](https://github.com/warrenwoodhouse/widgets) | 56 KB |
