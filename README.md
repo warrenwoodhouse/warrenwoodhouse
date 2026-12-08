@@ -55,6 +55,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 
 
 
+
 <!-- BEGIN REPO SIZES -->
 | Repo | Size |
 | --- | --- |
@@ -71,7 +72,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 | [bastille-uprising-game](https://github.com/warrenwoodhouse/bastille-uprising-game) | 1 KB |
 | [blog](https://github.com/warrenwoodhouse/blog) | 1 KB |
 | [bloggertemplates](https://github.com/warrenwoodhouse/bloggertemplates) | 4.26 MB |
-| [buttons](https://github.com/warrenwoodhouse/buttons) | 2.71 MB |
+| [buttons](https://github.com/warrenwoodhouse/buttons) | 2.72 MB |
 | [calculator](https://github.com/warrenwoodhouse/calculator) | 12 KB |
 | [charactersheet](https://github.com/warrenwoodhouse/charactersheet) | 8 KB |
 | [checklist](https://github.com/warrenwoodhouse/checklist) | 22 KB |
@@ -123,7 +124,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 | [logos](https://github.com/warrenwoodhouse/logos) | 1.33 MB |
 | [map](https://github.com/warrenwoodhouse/map) | 20.95 MB |
 | [mapicons](https://github.com/warrenwoodhouse/mapicons) | 8.18 MB |
-| [maps](https://github.com/warrenwoodhouse/maps) | 152.52 MB |
+| [maps](https://github.com/warrenwoodhouse/maps) | 153.18 MB |
 | [mastodon](https://github.com/warrenwoodhouse/mastodon) | 391.87 MB |
 | [minecraft](https://github.com/warrenwoodhouse/minecraft) | 5 KB |
 | [mods](https://github.com/warrenwoodhouse/mods) | 6 KB |
