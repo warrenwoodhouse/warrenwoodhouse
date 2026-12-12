@@ -31,6 +31,10 @@ I have Autism & ADHD. I enjoy playing on video games, playing on my guitar, play
 [![GitHub Streak](https://streak-stats.demolab.com?user=warrenwoodhouse&date_format=j%20M%5B%20Y%5D&background=FF000000&border=FF000000&stroke=FF0000&ring=FF0000&fire=FF0000&currStreakNum=FF0000&sideNums=FF0000&currStreakLabel=FF0000&sideLabels=FF0000&excludeDaysLabel=FF0000)](https://git.io/streak-stats)
 <sub>Widget made using [GitHub Streak](https://streak-stats.demolab.com/demo/) by [DemoLab](https://www.demolab.com/)</sub>
 
+## Pull Requests
+* add: my first ever pull request
+* [Fix and improve the branded sticky header](https://github.com/warrenwoodhouse/header/pull/1)
+
 # Repo Sizes
 This section is automatically refreshed every 12 hours using the [GitHub Actions (Bot)](https://github.com/actions) and shows the current size of every public repository I own.
 
@@ -187,6 +191,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 Things I’ve created over the years. You’ll also find external links here that link to pages where my contents are stored on other services, such as that of The Sims 4 Gallery, for instance.
 
 * [Warren Maps](https://warrenwoodhouse.github.io/maps): Custom made interactive and static maps, you’ll also find a Maps Wiki here, Map Editors for Leaflet and MediaWiki as well as Map Icons as well. My Google MyMaps maps have been converted into Leaflet maps and migrated to here.
+* [Header Plugin](https://warrenwoodhouse.github.io/header): This free plugin lets you use a custom header for your websites and blogs and has custom branding logos for your brands which automatically changes when you visit a specific page or brand on your website.
 * [GitHub Repo Size Plugin](https://warrenwoodhouse.github.io/reposize): Free GitHub only plugin that allows you to showcase all of your repositories sizes in Megabytes on your own README file.
 * [Amazon Silk for Leaflet Plugin](https://warrenwoodhouse.github.io/amazonsilkforleaflet): A free to use plugin for Leaflet, tailored for various map layouts and includes keyboard support, accessibility support for disabled users and more.
 * [T-Codes (formerly: The-Music-Codes, Piczo Zone and Piczo Pros)](https://warrenwoodhouse.blogspot.com/codes): Tutorials, How Tos and created content to help build your websites and blogs from the ground up. This website features an extensive collection of codes by me and ones I’ve acquired 20 years ago. You’ll also find widgets, plugins, web designs and more. Check it out! Also includes my archive of WidgetBox widgets which have all been converted for modern uses.
