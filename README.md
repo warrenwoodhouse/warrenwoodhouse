@@ -33,7 +33,16 @@ I have Autism & ADHD. I enjoy playing on video games, playing on my guitar, play
 
 ## Pull Requests
 * add: my first ever pull request
-* [Fix and improve the branded sticky header](https://github.com/warrenwoodhouse/header/pull/1)
+* [Leaflet: I would like support for setting up interactive maps on GitHub using Leaflet](https://github.com/warrenwoodhouse/maps/pull/1) (done)
+* [Welcome to the Maps discussions!](https://github.com/warrenwoodhouse/maps/pull/2) (ongoing)
+* [Kona Real Life Map Updates](https://github.com/warrenwoodhouse/maps/pull/3) (ongoing)
+* [DRIVECLUB Real Life Map Updates](https://github.com/warrenwoodhouse/maps/pull/4) (ongoing)
+* [Beamish Museum Map Updates](https://github.com/warrenwoodhouse/maps/pull/5) (ongoing)
+* [Horizon: Zero Dawn Real Life Map Updates](https://github.com/warrenwoodhouse/maps/pull/6) (ongoing)
+* [Suggest a Location > Assassin’s Creed Real Life Map](https://github.com/warrenwoodhouse/maps/pull/7) (ongoing)
+* [I need help with importing my Fandom Wiki maps to my GitHub repository](https://github.com/warrenwoodhouse/maps/pull/8) (almost done)
+* [Add sticky map header plugin](https://github.com/warrenwoodhouse/maps/pull/9) (merged)
+* [Fix and improve the branded sticky header](https://github.com/warrenwoodhouse/header/pull/1) (merged)
 
 # Repo Sizes
 This section is automatically refreshed every 12 hours using the [GitHub Actions (Bot)](https://github.com/actions) and shows the current size of every public repository I own.
