@@ -74,6 +74,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 
 
 
+
 <!-- BEGIN REPO SIZES -->
 | Repo | Size |
 | --- | --- |
@@ -118,7 +119,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 | [footer](https://github.com/warrenwoodhouse/footer) | 58 KB |
 | [forums](https://github.com/warrenwoodhouse/forums) | 5 KB |
 | [gamemaps](https://github.com/warrenwoodhouse/gamemaps) | 5 KB |
-| [games](https://github.com/warrenwoodhouse/games) | 181 KB |
+| [games](https://github.com/warrenwoodhouse/games) | 1.02 MB |
 | [gamesaves](https://github.com/warrenwoodhouse/gamesaves) | 3 KB |
 | [gaming](https://github.com/warrenwoodhouse/gaming) | 101 KB |
 | [gamingtelephonedirectory](https://github.com/warrenwoodhouse/gamingtelephonedirectory) | 637 KB |
@@ -136,6 +137,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 | [gta5](https://github.com/warrenwoodhouse/gta5) | 5 KB |
 | [gtav](https://github.com/warrenwoodhouse/gtav) | 363 KB |
 | [guides](https://github.com/warrenwoodhouse/guides) | 3.14 MB |
+| [header](https://github.com/warrenwoodhouse/header) | 1.04 MB |
 | [index.html](https://github.com/warrenwoodhouse/index.html) | 0 KB |
 | [ingameclocktime](https://github.com/warrenwoodhouse/ingameclocktime) | 25 KB |
 | [js](https://github.com/warrenwoodhouse/js) | 26 KB |
@@ -143,7 +145,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 | [logos](https://github.com/warrenwoodhouse/logos) | 1.33 MB |
 | [map](https://github.com/warrenwoodhouse/map) | 20.95 MB |
 | [mapicons](https://github.com/warrenwoodhouse/mapicons) | 8.18 MB |
-| [maps](https://github.com/warrenwoodhouse/maps) | 155.47 MB |
+| [maps](https://github.com/warrenwoodhouse/maps) | 155.75 MB |
 | [mastodon](https://github.com/warrenwoodhouse/mastodon) | 391.87 MB |
 | [minecraft](https://github.com/warrenwoodhouse/minecraft) | 5 KB |
 | [mods](https://github.com/warrenwoodhouse/mods) | 6 KB |
@@ -185,7 +187,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 | [wallpapers](https://github.com/warrenwoodhouse/wallpapers) | 4 KB |
 | [warren](https://github.com/warrenwoodhouse/warren) | 12 KB |
 | [warrencode](https://github.com/warrenwoodhouse/warrencode) | 1 KB |
-| [warrenwoodhouse](https://github.com/warrenwoodhouse/warrenwoodhouse) | 1.81 MB |
+| [warrenwoodhouse](https://github.com/warrenwoodhouse/warrenwoodhouse) | 1.84 MB |
 | [warrenwoodhouse.github.io](https://github.com/warrenwoodhouse/warrenwoodhouse.github.io) | 420 KB |
 | [warrenx](https://github.com/warrenwoodhouse/warrenx) | 8 KB |
 | [widgets](https://github.com/warrenwoodhouse/widgets) | 56 KB |
