@@ -75,6 +75,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 
 
 
+
 <!-- BEGIN REPO SIZES -->
 | Repo | Size |
 | --- | --- |
@@ -119,7 +120,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 | [footer](https://github.com/warrenwoodhouse/footer) | 58 KB |
 | [forums](https://github.com/warrenwoodhouse/forums) | 5 KB |
 | [gamemaps](https://github.com/warrenwoodhouse/gamemaps) | 5 KB |
-| [games](https://github.com/warrenwoodhouse/games) | 1.02 MB |
+| [games](https://github.com/warrenwoodhouse/games) | 1.06 MB |
 | [gamesaves](https://github.com/warrenwoodhouse/gamesaves) | 3 KB |
 | [gaming](https://github.com/warrenwoodhouse/gaming) | 101 KB |
 | [gamingtelephonedirectory](https://github.com/warrenwoodhouse/gamingtelephonedirectory) | 637 KB |
@@ -145,12 +146,12 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 | [logos](https://github.com/warrenwoodhouse/logos) | 1.33 MB |
 | [map](https://github.com/warrenwoodhouse/map) | 20.95 MB |
 | [mapicons](https://github.com/warrenwoodhouse/mapicons) | 8.18 MB |
-| [maps](https://github.com/warrenwoodhouse/maps) | 155.75 MB |
+| [maps](https://github.com/warrenwoodhouse/maps) | 155.76 MB |
 | [mastodon](https://github.com/warrenwoodhouse/mastodon) | 391.87 MB |
 | [minecraft](https://github.com/warrenwoodhouse/minecraft) | 5 KB |
 | [mods](https://github.com/warrenwoodhouse/mods) | 6 KB |
 | [music](https://github.com/warrenwoodhouse/music) | 5.47 MB |
-| [notes](https://github.com/warrenwoodhouse/notes) | 53 KB |
+| [notes](https://github.com/warrenwoodhouse/notes) | 74 KB |
 | [pdfs](https://github.com/warrenwoodhouse/pdfs) | 29.53 MB |
 | [photos](https://github.com/warrenwoodhouse/photos) | 5.54 MB |
 | [piczo](https://github.com/warrenwoodhouse/piczo) | 10 KB |
