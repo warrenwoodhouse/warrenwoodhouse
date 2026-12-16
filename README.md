@@ -78,6 +78,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 
 
 
+
 <!-- BEGIN REPO SIZES -->
 | Repo | Size |
 | --- | --- |
@@ -153,7 +154,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 | [minecraft](https://github.com/warrenwoodhouse/minecraft) | 5 KB |
 | [mods](https://github.com/warrenwoodhouse/mods) | 6 KB |
 | [music](https://github.com/warrenwoodhouse/music) | 5.47 MB |
-| [notes](https://github.com/warrenwoodhouse/notes) | 74 KB |
+| [notes](https://github.com/warrenwoodhouse/notes) | 695 KB |
 | [offlinefunctionalityandcheckboxforleaflet](https://github.com/warrenwoodhouse/offlinefunctionalityandcheckboxforleaflet) | 13 KB |
 | [pdfs](https://github.com/warrenwoodhouse/pdfs) | 29.53 MB |
 | [photos](https://github.com/warrenwoodhouse/photos) | 5.54 MB |
@@ -191,7 +192,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 | [wallpapers](https://github.com/warrenwoodhouse/wallpapers) | 4 KB |
 | [warren](https://github.com/warrenwoodhouse/warren) | 12 KB |
 | [warrencode](https://github.com/warrenwoodhouse/warrencode) | 1 KB |
-| [warrenwoodhouse](https://github.com/warrenwoodhouse/warrenwoodhouse) | 1.85 MB |
+| [warrenwoodhouse](https://github.com/warrenwoodhouse/warrenwoodhouse) | 1.86 MB |
 | [warrenwoodhouse.github.io](https://github.com/warrenwoodhouse/warrenwoodhouse.github.io) | 420 KB |
 | [warrenx](https://github.com/warrenwoodhouse/warrenx) | 8 KB |
 | [widgets](https://github.com/warrenwoodhouse/widgets) | 56 KB |
