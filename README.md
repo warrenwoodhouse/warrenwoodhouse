@@ -77,6 +77,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 
 
 
+
 <!-- BEGIN REPO SIZES -->
 | Repo | Size |
 | --- | --- |
@@ -147,7 +148,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 | [logos](https://github.com/warrenwoodhouse/logos) | 1.33 MB |
 | [map](https://github.com/warrenwoodhouse/map) | 20.95 MB |
 | [mapicons](https://github.com/warrenwoodhouse/mapicons) | 8.18 MB |
-| [maps](https://github.com/warrenwoodhouse/maps) | 155.86 MB |
+| [maps](https://github.com/warrenwoodhouse/maps) | 155.89 MB |
 | [mastodon](https://github.com/warrenwoodhouse/mastodon) | 391.87 MB |
 | [minecraft](https://github.com/warrenwoodhouse/minecraft) | 5 KB |
 | [mods](https://github.com/warrenwoodhouse/mods) | 6 KB |
