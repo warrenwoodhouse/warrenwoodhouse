@@ -85,6 +85,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 
 
 
+
 <!-- BEGIN REPO SIZES -->
 | Repo | Size |
 | --- | --- |
@@ -130,7 +131,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 | [footer](https://github.com/warrenwoodhouse/footer) | 58 KB |
 | [forums](https://github.com/warrenwoodhouse/forums) | 5 KB |
 | [gamemaps](https://github.com/warrenwoodhouse/gamemaps) | 5 KB |
-| [games](https://github.com/warrenwoodhouse/games) | 1.06 MB |
+| [games](https://github.com/warrenwoodhouse/games) | 1.99 MB |
 | [gamesaves](https://github.com/warrenwoodhouse/gamesaves) | 3 KB |
 | [gaming](https://github.com/warrenwoodhouse/gaming) | 101 KB |
 | [gamingtelephonedirectory](https://github.com/warrenwoodhouse/gamingtelephonedirectory) | 637 KB |
@@ -167,7 +168,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 | [photos](https://github.com/warrenwoodhouse/photos) | 5.54 MB |
 | [piczo](https://github.com/warrenwoodhouse/piczo) | 10 KB |
 | [pingstr](https://github.com/warrenwoodhouse/pingstr) | 17 KB |
-| [planetcoaster](https://github.com/warrenwoodhouse/planetcoaster) | 4 KB |
+| [planetcoaster](https://github.com/warrenwoodhouse/planetcoaster) | 24 KB |
 | [podcast](https://github.com/warrenwoodhouse/podcast) | 3.51 MB |
 | [podcasts](https://github.com/warrenwoodhouse/podcasts) | 4 KB |
 | [polls](https://github.com/warrenwoodhouse/polls) | 19 KB |
