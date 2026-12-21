@@ -87,6 +87,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 
 
 
+
 <!-- BEGIN REPO SIZES -->
 | Repo | Size |
 | --- | --- |
@@ -103,7 +104,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 | [bastille-uprising-game](https://github.com/warrenwoodhouse/bastille-uprising-game) | 1 KB |
 | [blog](https://github.com/warrenwoodhouse/blog) | 1 KB |
 | [bloggertemplates](https://github.com/warrenwoodhouse/bloggertemplates) | 4.26 MB |
-| [blogs](https://github.com/warrenwoodhouse/blogs) | 25 KB |
+| [blogs](https://github.com/warrenwoodhouse/blogs) | 32 KB |
 | [buttons](https://github.com/warrenwoodhouse/buttons) | 2.72 MB |
 | [calculator](https://github.com/warrenwoodhouse/calculator) | 12 KB |
 | [charactersheet](https://github.com/warrenwoodhouse/charactersheet) | 8 KB |
@@ -132,7 +133,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 | [footer](https://github.com/warrenwoodhouse/footer) | 58 KB |
 | [forums](https://github.com/warrenwoodhouse/forums) | 5 KB |
 | [gamemaps](https://github.com/warrenwoodhouse/gamemaps) | 5 KB |
-| [games](https://github.com/warrenwoodhouse/games) | 2.10 MB |
+| [games](https://github.com/warrenwoodhouse/games) | 20.43 MB |
 | [gamesaves](https://github.com/warrenwoodhouse/gamesaves) | 3 KB |
 | [gaming](https://github.com/warrenwoodhouse/gaming) | 101 KB |
 | [gamingtelephonedirectory](https://github.com/warrenwoodhouse/gamingtelephonedirectory) | 637 KB |
@@ -149,7 +150,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 | [gta3](https://github.com/warrenwoodhouse/gta3) | 241 KB |
 | [gta5](https://github.com/warrenwoodhouse/gta5) | 5 KB |
 | [gtav](https://github.com/warrenwoodhouse/gtav) | 363 KB |
-| [guides](https://github.com/warrenwoodhouse/guides) | 3.15 MB |
+| [guides](https://github.com/warrenwoodhouse/guides) | 3.18 MB |
 | [header](https://github.com/warrenwoodhouse/header) | 1.04 MB |
 | [index.html](https://github.com/warrenwoodhouse/index.html) | 0 KB |
 | [ingameclocktime](https://github.com/warrenwoodhouse/ingameclocktime) | 25 KB |
@@ -169,7 +170,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 | [photos](https://github.com/warrenwoodhouse/photos) | 5.54 MB |
 | [piczo](https://github.com/warrenwoodhouse/piczo) | 10 KB |
 | [pingstr](https://github.com/warrenwoodhouse/pingstr) | 17 KB |
-| [planetcoaster](https://github.com/warrenwoodhouse/planetcoaster) | 24 KB |
+| [planetcoaster](https://github.com/warrenwoodhouse/planetcoaster) | 56 KB |
 | [podcast](https://github.com/warrenwoodhouse/podcast) | 3.51 MB |
 | [podcasts](https://github.com/warrenwoodhouse/podcasts) | 4 KB |
 | [polls](https://github.com/warrenwoodhouse/polls) | 19 KB |
