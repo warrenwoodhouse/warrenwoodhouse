@@ -99,6 +99,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 
 
 
+
 <!-- BEGIN REPO SIZES -->
 | Repo | Size |
 | --- | --- |
@@ -176,6 +177,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 | [mods](https://github.com/warrenwoodhouse/mods) | 6 KB |
 | [music](https://github.com/warrenwoodhouse/music) | 5.47 MB |
 | [notes](https://github.com/warrenwoodhouse/notes) | 702 KB |
+| [offlinefunctionality](https://github.com/warrenwoodhouse/offlinefunctionality) | 13 KB |
 | [offlinefunctionalityandcheckboxforleaflet](https://github.com/warrenwoodhouse/offlinefunctionalityandcheckboxforleaflet) | 13 KB |
 | [pdfs](https://github.com/warrenwoodhouse/pdfs) | 29.53 MB |
 | [photos](https://github.com/warrenwoodhouse/photos) | 5.54 MB |
