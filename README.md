@@ -105,6 +105,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 
 
 
+
 <!-- BEGIN REPO SIZES -->
 | Repo | Size |
 | --- | --- |
@@ -124,7 +125,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 | [bloggertemplates](https://github.com/warrenwoodhouse/bloggertemplates) | 4.26 MB |
 | [blogs](https://github.com/warrenwoodhouse/blogs) | 9.90 MB |
 | [buttons](https://github.com/warrenwoodhouse/buttons) | 2.72 MB |
-| [calculator](https://github.com/warrenwoodhouse/calculator) | 12 KB |
+| [calculator](https://github.com/warrenwoodhouse/calculator) | 33 KB |
 | [charactersheet](https://github.com/warrenwoodhouse/charactersheet) | 8 KB |
 | [checklist](https://github.com/warrenwoodhouse/checklist) | 22 KB |
 | [ciphers](https://github.com/warrenwoodhouse/ciphers) | 13 KB |
@@ -151,7 +152,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 | [footer](https://github.com/warrenwoodhouse/footer) | 58 KB |
 | [forums](https://github.com/warrenwoodhouse/forums) | 5 KB |
 | [gamemaps](https://github.com/warrenwoodhouse/gamemaps) | 5 KB |
-| [games](https://github.com/warrenwoodhouse/games) | 43.16 MB |
+| [games](https://github.com/warrenwoodhouse/games) | 43.17 MB |
 | [gamesaves](https://github.com/warrenwoodhouse/gamesaves) | 3 KB |
 | [gaming](https://github.com/warrenwoodhouse/gaming) | 101 KB |
 | [gamingtelephonedirectory](https://github.com/warrenwoodhouse/gamingtelephonedirectory) | 637 KB |
