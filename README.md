@@ -108,6 +108,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 
 
 
+
 <!-- BEGIN REPO SIZES -->
 | Repo | Size |
 | --- | --- |
@@ -125,7 +126,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 | [blog](https://github.com/warrenwoodhouse/blog) | 1 KB |
 | [blogflame](https://github.com/warrenwoodhouse/blogflame) | 1.59 MB |
 | [bloggertemplates](https://github.com/warrenwoodhouse/bloggertemplates) | 4.26 MB |
-| [blogs](https://github.com/warrenwoodhouse/blogs) | 10.05 MB |
+| [blogs](https://github.com/warrenwoodhouse/blogs) | 10.10 MB |
 | [buttons](https://github.com/warrenwoodhouse/buttons) | 2.72 MB |
 | [calculator](https://github.com/warrenwoodhouse/calculator) | 33 KB |
 | [charactersheet](https://github.com/warrenwoodhouse/charactersheet) | 8 KB |
@@ -180,7 +181,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 | [logos](https://github.com/warrenwoodhouse/logos) | 1.33 MB |
 | [map](https://github.com/warrenwoodhouse/map) | 20.95 MB |
 | [mapicons](https://github.com/warrenwoodhouse/mapicons) | 8.18 MB |
-| [maps](https://github.com/warrenwoodhouse/maps) | 203.20 MB |
+| [maps](https://github.com/warrenwoodhouse/maps) | 207.35 MB |
 | [mastodon](https://github.com/warrenwoodhouse/mastodon) | 391.87 MB |
 | [minecraft](https://github.com/warrenwoodhouse/minecraft) | 5 KB |
 | [mods](https://github.com/warrenwoodhouse/mods) | 6 KB |
@@ -225,7 +226,7 @@ This section is automatically refreshed every 12 hours using the [GitHub Actions
 | [wallpapers](https://github.com/warrenwoodhouse/wallpapers) | 4 KB |
 | [warren](https://github.com/warrenwoodhouse/warren) | 12 KB |
 | [warrencode](https://github.com/warrenwoodhouse/warrencode) | 1 KB |
-| [warrenwoodhouse](https://github.com/warrenwoodhouse/warrenwoodhouse) | 1.73 MB |
+| [warrenwoodhouse](https://github.com/warrenwoodhouse/warrenwoodhouse) | 1.74 MB |
 | [warrenwoodhouse.github.io](https://github.com/warrenwoodhouse/warrenwoodhouse.github.io) | 420 KB |
 | [warrenx](https://github.com/warrenwoodhouse/warrenx) | 8 KB |
 | [widgets](https://github.com/warrenwoodhouse/widgets) | 56 KB |
